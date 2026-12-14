@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Modificar estilos CSS</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header>
+        <h1>Curso de JavaScript: Interacción con HTML</h1>
+    </header>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="contenido.html">Modificar contenido HTML</a>
+        <a href="estilos.html">Modificar estilos CSS</a>
+        <a href="atributos.html">Modificar atributos HTML</a>
+    </nav>
+    <main>
+        <h2>Modificar estilos CSS</h2>
+        <!-- Párrafo cuyo estilo modificaremos con JavaScript -->
+        <p id="demo-estilo">JavaScript puede cambiar el estilo CSS de un elemento HTML.</p>
+
+        <!-- Botón que llama a la función cambiarEstilo al hacer clic -->
+        <button type="button" onclick="cambiarEstilo()">Cambiar estilo</button>
+
+        <script>
+            // Función que modifica el tamaño de fuente y el color del párrafo
+            function cambiarEstilo() {
+                // Obtenemos el elemento HTML mediante su identificador
+                const parrafo = document.getElementById("demo-estilo");
+                // Modificamos sus propiedades CSS de forma dinámica
+                parrafo.style.fontSize = "28px";
+                parrafo.style.color = "#0056b3";
+            }
+        </script>
+    </main>
+    <footer>
+        <p>Footer del sitio</p>
+    </footer>
+</body>
+</html>
