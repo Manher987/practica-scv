@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Modificar contenido HTML</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header>
+        <h1>Curso de JavaScript: Interacción con HTML</h1>
+    </header>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="contenido.html">Modificar contenido HTML</a>
+    </nav>
+    <main>
+        <h2>Modificar contenido HTML</h2>
+        <p id="demo-texto">Este texto cambiará al pulsar el botón.</p>
+        <button type="button" onclick="document.getElementById('demo-texto').innerHTML = '¡Hola desde JavaScript!'">
+            Cambiar texto
+        </button>
+    </main>
+    <footer>
+        <p>Footer del sitio</p>
+    </footer>
+</body>
+</html>
